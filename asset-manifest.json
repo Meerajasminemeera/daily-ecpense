@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/daily-ecpense/static/css/main.91d5fbe6.css",
+    "main.js": "/daily-ecpense/static/js/main.c8333cae.js",
+    "index.html": "/daily-ecpense/index.html",
+    "main.91d5fbe6.css.map": "/daily-ecpense/static/css/main.91d5fbe6.css.map",
+    "main.c8333cae.js.map": "/daily-ecpense/static/js/main.c8333cae.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.91d5fbe6.css",
+    "static/js/main.c8333cae.js"
+  ]
+}
